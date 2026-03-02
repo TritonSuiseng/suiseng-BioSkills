@@ -1,0 +1,11 @@
+# macOS
+.DS_Store
+
+# Marketplace guide (internal reference only)
+claude-marketplace-guide*.md
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo

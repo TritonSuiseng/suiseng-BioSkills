@@ -1,0 +1,11 @@
+{
+  "name": "biovis",
+  "version": "1.0.0",
+  "description": "Publication-quality bioinformatics and scientific data visualization skill",
+  "author": {
+    "name": "TritonSuiseng",
+    "url": "https://github.com/TritonSuiseng"
+  },
+  "license": "MIT",
+  "keywords": ["bioinformatics", "visualization", "heatmap", "volcano", "umap", "python", "R", "publication"]
+}
